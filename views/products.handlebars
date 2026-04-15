@@ -1,0 +1,9 @@
+<h1>Produtos</h1>
+
+<ul>
+  {{#each products}}
+    <li>
+      <a href="{{this.link}}">{{this.name}} - ${{this.price}}</a>
+    </li>
+  {{/each}}
+</ul>

@@ -1,0 +1,28 @@
+{
+  "name": "express-handlebars-nodemon",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon ./index.js localhost 3000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brnmilano/express-handlebars-nodemon.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/brnmilano/express-handlebars-nodemon/issues"
+  },
+  "homepage": "https://github.com/brnmilano/express-handlebars-nodemon#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-handlebars": "^9.0.1",
+    "nodemon": "^3.1.14"
+  },
+  "devDependencies": {}
+}
